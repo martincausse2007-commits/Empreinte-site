@@ -62,12 +62,14 @@ export function InstallApp() {
           ) : env.ios ? (
             <ol className="space-y-2 text-sm">
               <Step n={1}>
-                Dans <b>Safari</b>, touchez <Share size={15} className="inline align-[-3px]" /> <b>Partager</b> (en bas de l&apos;écran).
+                Ouvrez cette page dans <b>Safari</b> (pas dans une autre appli : si le lien s&apos;ouvre ailleurs, copiez-le et collez-le dans Safari).
               </Step>
               <Step n={2}>
-                Choisissez <SquarePlus size={15} className="inline align-[-3px]" /> <b>« Sur l&apos;écran d&apos;accueil »</b>, puis <b>Ajouter</b>.
+                Touchez <Share size={15} className="inline align-[-3px]" /> <b>Partager</b>. Sur les iPhone récents, il est dans le menu <b>•••</b> en bas à droite.
               </Step>
-              <Step n={3}>Ouvrez Quinzo depuis la nouvelle icône.</Step>
+              <Step n={3}>
+                Faites défiler la liste vers le bas et choisissez <SquarePlus size={15} className="inline align-[-3px]" /> <b>« Sur l&apos;écran d&apos;accueil »</b> (ou « Ajouter à l&apos;écran d&apos;accueil »), puis <b>Ajouter</b>.
+              </Step>
             </ol>
           ) : (
             <ol className="space-y-2 text-sm">
