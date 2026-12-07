@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { CalendarDays, ChevronLeft, ChevronRight, Copy, Eye, LayoutTemplate, Loader2, MoreHorizontal, Plus, Redo2, RefreshCw, Share2, Sparkles, Trash2, Undo2, UserPlus } from "lucide-react";
+import { CalendarDays, ChevronLeft, ChevronRight, Copy, Eye, LayoutTemplate, Loader2, MoreHorizontal, Plus, Redo2, RefreshCw, Share2, Smartphone, Sparkles, Trash2, Undo2, UserPlus } from "lucide-react";
 import { uid, useApp } from "@/lib/store";
 import type { Shift } from "@/lib/types";
 import { serviceActive, svTime } from "@/lib/rules";
@@ -275,6 +275,7 @@ export function PlanningView() {
                   <MenuItem icon={LayoutTemplate} label="Appliquer un modèle" onClick={() => (setMenuOpen(false), setTemplatesOpen(true))} />
                   <MenuItem icon={Share2} label="Partager le planning" onClick={() => (setMenuOpen(false), router.push("/partage"))} />
                   <MenuItem icon={Eye} label="Voir comme un salarié" onClick={() => (setMenuOpen(false), router.push("/salarie"))} />
+                  <MenuItem icon={Smartphone} label="Installer sur mon téléphone" onClick={() => (setMenuOpen(false), router.push("/reglages"))} />
                   <div className="my-1 h-px bg-slate-100" />
                   <MenuItem
                     icon={Trash2}

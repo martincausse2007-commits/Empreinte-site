@@ -17,6 +17,7 @@ const BREAKS = [0, 20, 30, 45, 60, 90];
 import { BackButton, Button, Card, Field, Modal, PageHeader, Toggle, useConfirm, Stepper, TimeSelect, buttonClass, cx, inputClass, useToast } from "@/components/ui";
 import { Question, RulesFields, Segmented } from "@/components/setup/SetupWizard";
 import { ConventionPicker } from "@/components/setup/ConventionPicker";
+import { InstallApp } from "@/components/InstallApp";
 
 export default function SettingsPage() {
   const { state, update, reset, mode, userEmail, signOut, establishments, activeId, removeEstablishment } = useApp();
@@ -38,6 +39,8 @@ export default function SettingsPage() {
       <div className="mt-2">
         <PageHeader title="Réglages" />
       </div>
+
+      <InstallApp />
 
       <Card className="mb-4 p-5">
         <h2 className="mb-4 font-semibold">Établissement</h2>

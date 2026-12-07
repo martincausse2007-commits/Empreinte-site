@@ -5,6 +5,12 @@ Je le mets à jour à chaque lot. Coche les cases au fur et à mesure.
 
 ---
 
+## Mettre Quinzo sur ton téléphone
+
+- [ ] **Tout de suite (démo)** : sur ton téléphone, ouvre le lien de la démo dans Safari (iPhone) ou Chrome (Android) → Partager → « Sur l'écran d'accueil ». C'est un raccourci vers la démo.
+- [ ] **La vraie appli** : une fois le site en ligne sur Vercel (étape 5 plus bas), ouvre son adresse sur ton téléphone → Réglages → « Quinzo sur votre téléphone », et suis les 3 étapes. L'icône ouvre directement ton planning (et l'espace salarié pour tes employés).
+- [ ] Pas besoin de l'App Store ni de Google Play (payants : 99 $/an chez Apple, 25 $ chez Google). On pourra le faire plus tard si tu veux une appli « en magasin ».
+
 ## Phase 2 terminée — à faire de ton côté
 
 - [ ] **Si Supabase est déjà en place** : SQL Editor → copier-coller `planning/supabase/migrations/20261124000004_equipe.sql` → Run (« Success »). Sinon, fais-le juste après les 3 premières migrations.

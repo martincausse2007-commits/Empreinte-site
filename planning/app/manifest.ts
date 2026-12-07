@@ -1,12 +1,14 @@
 import type { MetadataRoute } from "next";
 
-// Application installable (« Ajouter à l'écran d'accueil ») : l'espace salarié s'ouvre comme une appli.
+// Application installable (« Ajouter à l'écran d'accueil ») : Quinzo s'ouvre comme une appli.
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Quinzo — mon planning",
+    name: "Quinzo — planning d'équipe",
     short_name: "Quinzo",
-    description: "Votre planning, vos heures, vos demandes de congé et d'échange.",
-    start_url: "/moi",
+    description: "Le planning de l'équipe : pour le gérant comme pour les salariés.",
+    // Gérant → planning, salarié → son espace (voir app/app/page.tsx)
+    start_url: "/app",
+    id: "/app",
     scope: "/",
     display: "standalone",
     background_color: "#fbf6f1",
